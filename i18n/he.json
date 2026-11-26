@@ -25,13 +25,5 @@
 	"wikibase-faceted-search-facet-show-more": "להציג עוד",
 	"wikibase-faceted-search-facet-show-less": "להציג פחות",
 	"wikibase-faceted-search-facet-range-min": "לכל הפחות",
-	"wikibase-faceted-search-facet-range-max": "לכל היותר",
-	"apihelp-wbfacetsearch-summary": "אחזור היבטי הסינון שהוגדרו עבור סוג הפריט שבביטוי החיפוש, כולל מספר המופעים של כל ערך בתוצאות החיפוש.",
-	"apihelp-wbfacetsearch-extended-description": "היבטי סינון מסוג רשימה מחזירים לכל היותר את 100 הערכים הנפוצים ביותר. להיבטי סינון מסוג טווח אין ערכים.",
-	"apihelp-wbfacetsearch-param-search": "ביטוי החיפוש שעבורו יש לאחזר את היבטי הסינון. הביטוי חייב לכלול מסנן לסוג פריט, כגון <kbd>haswbfacet:P1=Q1</kbd>.",
-	"apihelp-wbfacetsearch-param-namespaces": "מרחבי השם שבהם ייעשה החיפוש. כברירת מחדל, החיפוש מתבצע בכל מרחבי השם שניתן לחפש בהם, בניגוד ל־<kbd>list=search</kbd>, שבו החיפוש נעשה כברירת מחדל במרחב השם הראשי בלבד.",
-	"apihelp-wbfacetsearch-example-1": "קבלת ההיבטים של פריטים מסוג <kbd>Q1</kbd>.",
-	"apierror-wbfs-not-configured": "חיפוש רב־פנים אינו מוגדר בוויקי הזה.",
-	"apierror-wbfs-item-type-required": "ביטוי החיפוש חייב לכלול מסנן לפי סוג פריט, כגון <kbd>haswbfacet:P1=Q1</kbd>.",
-	"apierror-wbfs-invalid-search": "ביטוי החיפוש מכיל מסנן לפי היבטים עם מזהה מאפיין לא תקין."
+	"wikibase-faceted-search-facet-range-max": "לכל היותר"
 }
