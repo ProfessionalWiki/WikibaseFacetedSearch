@@ -1,0 +1,36 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"wikibasefacetedsearch-description": "[[Special:Search]] کوں پہلو دار ڳول صلاحیتاں نال بہتر بݨیندا ہے۔ مثال قسم یا بیان قدراں دی بنیاد تے نتیجے فلٹر کرو",
+	"special-wikibase-faceted-search-config": "پہلو آلی ڳول ترتیب",
+	"wikibase-faceted-search-config-invalid": "تہاݙیاں تبدیلیاں محفوظ کائنی تھئیاں۔ انھاں وچ ہیٹھ آلی {{PLURAL:$1|خرابی|خرابیاں}} ہن:",
+	"wikibase-faceted-search-config-tab-name": "ٹیب سرخی",
+	"wikibase-faceted-search-config-tab-name-missing": "کوئی ٹیب سرخی مقرر کائنی",
+	"wikibase-faceted-search-config-tab-name-create-title": "$1 کیتے ٹیب سرخی بݨاؤ",
+	"wikibase-faceted-search-config-tab-name-edit-title": "$1 کیتے ٹیب سرخی ترمیم کرو",
+	"wikibase-faceted-search-config-help-documentation": "تُساں ترمیم علاقے دے ہیٹھ [[#ConfigurationDocumentation|ترتیب دستاویز ݙیکھ سڳدے ہو]]۔",
+	"wikibase-faceted-search-config-help-example": "پورا مثال JSON",
+	"wikibase-faceted-search-instance-type-all": "سارے",
+	"wikibase-faceted-search-filters": "چھاݨݨ آلے",
+	"wikibase-faceted-search-settings": "ترتیب ݙیو",
+	"wikibase-faceted-search-facet-all-selected-values": "ساریاں چُݨیاں ڳئیاں قدراں",
+	"wikibase-faceted-search-facet-any-selected-values": "کوئی چُݨی ڳئی قدر",
+	"wikibase-faceted-search-facet-any-value": "کوئی قدر",
+	"wikibase-faceted-search-facet-no-value": "کوئی قدر کائنی",
+	"wikibase-faceted-search-facet-apply": "لاگو کرو",
+	"wikibase-faceted-search-facet-show-more": "مزید ݙکھاؤ",
+	"wikibase-faceted-search-facet-show-less": "گھٹ ݙکھاؤ",
+	"wikibase-faceted-search-facet-range-min": "گھٹ توں گھٹ",
+	"wikibase-faceted-search-facet-range-max": "زیادہ توں زیادہ",
+	"apihelp-wbfacetsearch-summary": "ڳول اظہار دی شے قسم واسطے ترتیب کیتے ڳئے پہلو گھنو، اوں ڳول واسطے قدر گنتیاں سمیت۔",
+	"apihelp-wbfacetsearch-extended-description": "تندیر پہلو ودھ توں ودھ 100 سب توں عام قدراں واپس کریندے ہن۔ رینج پہلوواں دیاں کوئی قدراں کائنی۔",
+	"apihelp-wbfacetsearch-param-search": "اوہ ڳول اظہار جنہاں واسطے پہلو گھنݨے ہن۔ ایندے وچ شے قسم فلٹر ہووݨا چاہیدا ہے، جیویں <kbd>haswbfacet:P1=Q1</kbd>۔",
+	"apihelp-wbfacetsearch-param-namespaces": "تلاش واسطے ناں جاہواں۔ ڈیفالٹ ساریاں تلاش جوڳیاں ناں جاہواں ہن، <kbd>list=search</kbd> دے برعکس، جیندا ڈیفالٹ بنیادی ناں جاہ ہے۔",
+	"apihelp-wbfacetsearch-example-1": "قسم <kbd>Q1</kbd> دیاں شئیں واسطے پہلو گھنو۔",
+	"apierror-wbfs-not-configured": "پہلو دار ڳول ایں وکی تے ترتیب کائنی کیتی ڳئی۔",
+	"apierror-wbfs-item-type-required": "ڳول اظہار وچ شے قسم فلٹر ہووݨا چاہیدا ہے، جیویں <kbd>haswbfacet:P1=Q1</kbd>۔",
+	"apierror-wbfs-invalid-search": "ڳول اظہار وچ غلط خاصیت ID آلا پہلو فلٹر موجود ہے۔"
+}
