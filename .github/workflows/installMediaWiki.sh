@@ -71,4 +71,4 @@ git submodule set-url view/lib/wikibase-serialization https://github.com/wmde/Wi
 git submodule set-url view/lib/wikibase-data-values https://github.com/wmde/DataValuesJavaScript.git 2>/dev/null || true
 git submodule set-url view/lib/wikibase-data-model https://github.com/wmde/WikibaseDataModelJavaScript.git 2>/dev/null || true
 
-git submodule sync && git submodule init && git submodule update --recursive
+git submodule sync && git submodule init && git submodule update re-release 
