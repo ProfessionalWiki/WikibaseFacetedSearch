@@ -24,5 +24,13 @@
 	"wikibase-faceted-search-facet-show-more": "Prikaži več",
 	"wikibase-faceted-search-facet-show-less": "Prikaži manj",
 	"wikibase-faceted-search-facet-range-min": "Minimum",
-	"wikibase-faceted-search-facet-range-max": "Maksimum"
+	"wikibase-faceted-search-facet-range-max": "Maksimum",
+	"apihelp-wbfacetsearch-summary": "Pridobitev konfiguriranih faset za vrsto predmeta iskalnega izraza s številom vrednosti za to iskanje.",
+	"apihelp-wbfacetsearch-extended-description": "Seznam faset vrne največ 100 najpogostejših vrednosti. Fasete obsega nimajo vrednosti.",
+	"apihelp-wbfacetsearch-param-search": "Iskalni izraz za pridobitev faset. Vsebovati mora filter vrste predmeta, kot je <kbd>haswbfacet:P1=Q1</kbd>.",
+	"apihelp-wbfacetsearch-param-namespaces": "Imenski prostori za iskanje. Privzeto so nastavljeni vsi imenski prostori, v katerih je mogoče iskati, za razliko od <kbd>list=search</kbd>, ki privzeto uporablja glavni imenski prostor.",
+	"apihelp-wbfacetsearch-example-1": "Pridobitev faset za predmete tipa <kbd>Q1</kbd>.",
+	"apierror-wbfs-not-configured": "Fasetno iskanje v tem vikiju ni konfigurirano.",
+	"apierror-wbfs-item-type-required": "Iskalni izraz mora vsebovati filter tipa predmeta, kot je <kbd>haswbfacet:P1=Q1</kbd>.",
+	"apierror-wbfs-invalid-search": "Iskalni izraz vsebuje fasetni filter z neveljavnim ID-jem lastnosti."
 }
